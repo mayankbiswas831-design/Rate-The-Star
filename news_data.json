@@ -1,5 +1,75 @@
 [
     {
+        "title": "Doctors worry that children glued to screens during school may be damaging their eyes - NBC News",
+        "stars": 1,
+        "confidence_score": "99.9%",
+        "timestamp": "2026-12-27T17:43:35.940139",
+        "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazR4UEs3V28teVpVOHR3aDljRHRDUFNzWGQ2VGxtVkdCMmdtM0FaNjJuOHU5RmpvcU1mU1lsSVRSQU5DWC0wVjBBdkRLT2VPQ0g4VDFVTnFVZEJrYzBzbUNUMFdXaFhtTjFkN3U0anV0ajUzczVBWVVyN3ZONGJ4TVY1NWhLRzlwVlR2ZkVsT2x6akx6YTRwV3RuNGE5NjJ2cmpqM1B3?oc=5"
+    },
+    {
+        "title": "How Ron DeSantis changed Florida forever - Politico",
+        "stars": 5,
+        "confidence_score": "99.8%",
+        "timestamp": "2026-12-27T17:43:35.919696",
+        "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRVFVdElqT3hyZDNZNTFMcTM1SUdhZVQybW1OZUg1YXJzYmZ4MXpVaDQxODJseFJGaXVHa3F1TXR6MGE1bTZ1dmdDS0FUSWZqNXNCMEh3UVVWMXJUbVg3cUZEQlo3Mm5HM3JPTnNDTlU3M0RFRy12R2MtWlJTdF9yM3BFNA?oc=5"
+    },
+    {
+        "title": "3 children, 1 adult killed in Florida stabbing called \"one of the most horrific incidents\" - CBS News",
+        "stars": 1,
+        "confidence_score": "99.7%",
+        "timestamp": "2026-12-27T17:43:35.901800",
+        "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IUmVjX2J1R0hxTjlBTHRnbjRlcFZBUmZZdXpTaHU4R19RZTFMZVB3azd3b2txSGhsYjIzT1VXUXJkYzVTaHFOeGdhT3A2RWNwOFE3QjU2QmlfcFlUTlkwR3gwTXVHTDZfZjNzX3JYbzM3TlVYZW44?oc=5"
+    },
+    {
+        "title": "\u2018No End in Sight.\u2019 Nancy Guthrie\u2019s Family Grieves Under a Withering Spotlight. - The New York Times",
+        "stars": 1,
+        "confidence_score": "99.0%",
+        "timestamp": "2026-12-27T17:43:35.879648",
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OVVVPMjZhNXJLbjZYR3M0VHFSazB5RURnM1Y3SGNqMmx0ZEJYVGFiWGNYeWVGaFRmcm56Y2JPODNvTDlKM20yUGU2RVBfNDE4TE5jaWQ5OGx1RnVZejF1T3VZZV96RzJxcHRTTXVrZVBSaF9C?oc=5"
+    },
+    {
+        "title": "One of nation\u2019s largest malls gets a scare when gunfire sends visitors scurrying for cover - AP News",
+        "stars": 1,
+        "confidence_score": "93.9%",
+        "timestamp": "2026-12-27T17:43:35.855746",
+        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVNBdzdWMm5pbmUxUnRsbGFrV3RDM2YxSHgzR013NFRhSmJTOHNWZU9CbEtFeHFyZW9Cem1aTlFwN2VLSnhHTW4xWGNqMmJwMEJvc2VEOWdzUjFCVV9mXzU0WTV4Qnp3VnZRa2RxMFdtNUpENlZEWnJQR2l0bENHbGhOSGJiQTFSdENWWktia2lRakE?oc=5"
+    },
+    {
+        "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared - NPR",
+        "stars": 1,
+        "confidence_score": "99.9%",
+        "timestamp": "2026-12-27T17:43:35.833438",
+        "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSEFXX3J4WG9TVlFwcWtrNGNHZ3FqYXJ5LU9YdEdNWnQ3aTc2RG5DS1gtMnpFTzl2Q1BhZHhoeTNDVVdxYk9JS2RrZDU1aTZxaGNEQlJyS2hnNG1ZVVNCcGVvYU9YRV90U1VYVDFOaWlqUnI5TUd5OXVpUjJfRUpHVENuMERSUnFDSkRtNzdaeExBTk5WSWVtWk1QMHJLQTBlalpIdGVuSGw?oc=5"
+    },
+    {
+        "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties - Fox News",
+        "stars": 2,
+        "confidence_score": "61.6%",
+        "timestamp": "2026-12-27T17:43:35.814386",
+        "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkZ2b19xcXp5SVVRYmtYTGxDLUtRT2RMNGhVcFRPNHZabUZ1aG5GT0VuSHQ3cVc2bEN1VUdvNk5hcXRXaW9BYXpSeGRYUVF6VDVuUy1iRy1DNU1zS2pvLXF0NGRyV1lDeVdOUUhSenUzaVpwMGE2akZEN3Jmc014b2tJZEQ1RXJwVjZWZlh1dXlnbmE0SkZ5VnVqSWdNdjBLN0tHYngwMW9hTk55MGhGT0tDWmdRNWI0akdpa0k5NGZaU1nSAcgBQVVfeXFMT2ZKT3BaYmxGbllkSW5PdlZDV1dkMjRCTlIxVEZxdl8xRTdySEV0dzNtRWJzZHd2Z01tYmRiLWVZUTYwYmNoR1ItUDRrTWNwMWx1b3F0bzNybVNYZnY5OTlZQm5YbVhYMGtRWlJDYXlxRmRTVmlMUF9jUS1hbU5rT2x4S2RGVm5mVTZIQ0kybVVYWm1DNnRqa2V4MGNzRkNjQkxYWlc5Z3JEaDRVM012aEVxYXF2T0U2d09Ga0cxcmF0aFRsbTNWNTU?oc=5"
+    },
+    {
+        "title": "Super El Ni\u00f1o-fueled nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms - FOX Weather",
+        "stars": 1,
+        "confidence_score": "99.0%",
+        "timestamp": "2026-12-27T17:43:35.793458",
+        "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3BpNTJRMVRSV29Kd0xOWUppaktxeldXa0dWbHZ6dVNsWXJxYXdSY1FKY2Q4VnpyLW1tUTdnM1lXLTZQWDdZR1EtTjgzc2JYS3JKcDBJMnptN0w2Y05ua2NXX1BubUYtVkZhcXlWaWc2VFAtZXFEMW16RFlOMUlFbTc4RnJ4M3QwSzg4aGtBUUpsRmZsUXfSAZsBQVVfeXFMTmQ0UHFqUG1KSWVvYVpFOFpMWWQwY0hqV19iM1dPanlfVllld2FGRVlzU0NyQkpTYzVveHhXV0FLSXFCdGpiMjdxQnhEb2ZJMFZfX3ZXZXd3ZlJENTJldkRXQjhiYXBaUzcyOTZUbjV0U1NIdTg5a29GSUlTcHRZaXNfVlVvcU9oeUlDNHFRS1Y5YzlYazhpV2NfZ0k?oc=5"
+    },
+    {
+        "title": "Israel\u2019s new leader faces turmoil at home and escalates abroad, killing Hezbollah\u2019s commander in Lebanon - NBC News",
+        "stars": 1,
+        "confidence_score": "99.1%",
+        "timestamp": "2026-12-27T17:43:35.769654",
+        "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXZPTGJ2TTNxSi12d05pQjNxUDlnWHhjbGlGejhnaFBzNEJpUmVYcGhQSnlGZGlyZGhRNXdsaXVlLTFoTm9PU0ZvTkdzSmhHS29mRGI3VGF3Unc1ME1wc1h6QnlIX0IwbmJGMmp4Vnl0VmZUeXhZY0dSUFQ3dTJJU21nTmdOSncxOXllQ1lsMUxwVHY2Tk5sQnpvVzVxYnlzS3QtN2F4SlF2MzVJbzFlanh1VUk4NlU?oc=5"
+    },
+    {
+        "title": "Why have US lawmakers warned Trump over attacking Cuba? - Al Jazeera",
+        "stars": 1,
+        "confidence_score": "99.4%",
+        "timestamp": "2026-12-27T17:43:35.745343",
+        "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJhMG1zLXhrNGh5bzBQV0pJaXhPakVyenZuam9JY3dNRmdkQU9SanZBaTFjaTZSSmppTzd5SzhwcTFuMGx6RlpPUENlUVRaaGpleUE5S2dadnJYQzNILWowNkJMQ05oZUhQV0Z1NU9YakVuM1dZR182eXZWX1BYc2FxYTE1VFNzUWc4Q3BDd2FaRm5nOFJKb0JUR27SAaIBQVVfeXFMUG9PWl9RakRMMmhXNTUxNkNKaFl4R0tOcXBNczlSNUR1cW1iQlhmbC1PdkJueVFuM1Z3S2l4N25BMHhBZDByMlNJN0dUZVQxY19NTUxSMGhZRlRCcE1oWk9jNGlQQ1VxRUQ2VW85X3hPc204NjQzVkRZaHN4azVaOTlYdDVLY2RpSnVSZTJ5czRydHE2cVBQLWotS3NBX1pKTnp3?oc=5"
+    },
+    {
         "title": "Heavy rain, strong winds and flooding concerns return to Maine Monday - WMTW",
         "stars": 2,
         "confidence_score": "79.9%",
